@@ -1,0 +1,6 @@
+url: https://github.com/ziyingzhishang/resido/tree/main/packages/dsh
+name: ziyingzhishang/resido#dsh
+category: memory
+description:
+  en: "Local-first SQLite context governance for long sessions: SNR and KV-aware compaction, constraint and plan preservation, push recall, /resido commands, and a 4-view workbench."
+  zh: "面向长会话的本地 SQLite 上下文治理插件：信噪比与 KV 感知压缩、硬约束与执行计划保护、Push 召回、/resido 命令及四视图工作台。"
